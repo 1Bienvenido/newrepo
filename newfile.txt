@@ -1,2 +1,2 @@
 Hi there,
-I am learning git and GitHub for my next portfolios. 
+I am learning git and GitHub for my next portfolios. Hopefully, I will be able to learn and execute these commands one day by myself. 
